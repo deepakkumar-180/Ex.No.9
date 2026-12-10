@@ -51,6 +51,10 @@ Tools/LLMs for Video Generation:
 4.	Comparison Report: A report highlighting the differences and similarities between the original and generated Videos, along with any adjustments made to the prompt.
 
 # prompt used 
+# original reference viedo
+
+https://github.com/user-attachments/assets/7356e186-4640-487e-b92e-9c58a54f381a
+
 <h4>Prompt 1 – Basic Prompt:</h4>
 A futuristic city with modern buildings and moving vehicles.
 
@@ -58,9 +62,14 @@ https://github.com/user-attachments/assets/3a413e23-281e-401f-a520-864ffb64f3fb
 
 <h4>Prompt 2 – Detailed Prompt:</h4>
 A futuristic city with tall glass buildings, glowing lights, flying vehicles and people walking on the streets at night.
+
+https://github.com/user-attachments/assets/7356e186-4640-487e-b92e-9c58a54f381a
+
 <h4>Prompt 3 – Refined Prompt:</h4>
+
 A realistic futuristic city at night with tall glass skyscrapers, neon blue and purple lights, flying cars moving between buildings, people walking on the streets, cinematic lighting and smooth camera movement.
 
+https://github.com/user-attachments/assets/3a413e23-281e-401f-a520-864ffb64f3fb
 
 # Comparison Report
 
