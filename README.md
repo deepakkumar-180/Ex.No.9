@@ -49,5 +49,19 @@ Tools/LLMs for Video Generation:
 3.	Prompts Used: The text prompts created during the experiment.
 4.	Comparison Report: A report highlighting the differences and similarities between the original and generated Videos, along with any adjustments made to the prompt.
 
+# prompt used 
+<h4>Prompt 1 – Basic Prompt:</h4>
+A futuristic city with modern buildings and moving vehicles.
+<h4>Prompt 2 – Detailed Prompt:</h4>
+A futuristic city with tall glass buildings, glowing lights, flying vehicles and people walking on the streets at night.
+<h4>Prompt 3 – Refined Prompt:</h4>
+A realistic futuristic city at night with tall glass skyscrapers, neon blue and purple lights, flying cars moving between buildings, people walking on the streets, cinematic lighting and smooth camera movement.
+
+# Comparison Report
+<p>- Original Video: Used as a reference for identifying objects, colors, lighting and movement.
+- Generated Video: Created using the refined text prompt.
+- Similarities: The generated video contains similar objects, colors and visual style.
+- Differences: Some movements, background details and object positions may differ from the original.
+- Adjustment: Additional details about lighting, movement and camera angles were included to improve the result.</p>
 ## Conclusion:
 By using detailed and well-crafted prompts, text-to-Video generation models can be effective in reproducing an Video closely. The quality of the generated Video depends on how accurately the prompt describes the Video's key elements. The experiment demonstrates the importance of prompt refinement and iteration when working with AI tools to achieve desired outcomes. With practice, the model can generate Videos that closely match real-world visuals, which is useful for creative and practical applications.
