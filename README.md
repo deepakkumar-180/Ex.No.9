@@ -66,5 +66,7 @@ A realistic futuristic city at night with tall glass skyscrapers, neon blue and 
 - Similarities: The generated video contains similar objects, colors and visual style.
 - Differences: Some movements, background details and object positions may differ from the original.
 - Adjustment: Additional details about lighting, movement and camera angles were included to improve the result.</p>
+
 ## Conclusion:
+
 By using detailed and well-crafted prompts, text-to-Video generation models can be effective in reproducing an Video closely. The quality of the generated Video depends on how accurately the prompt describes the Video's key elements. The experiment demonstrates the importance of prompt refinement and iteration when working with AI tools to achieve desired outcomes. With practice, the model can generate Videos that closely match real-world visuals, which is useful for creative and practical applications.
