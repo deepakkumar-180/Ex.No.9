@@ -53,6 +53,9 @@ Tools/LLMs for Video Generation:
 # prompt used 
 <h4>Prompt 1 – Basic Prompt:</h4>
 A futuristic city with modern buildings and moving vehicles.
+
+https://github.com/user-attachments/assets/3a413e23-281e-401f-a520-864ffb64f3fb
+
 <h4>Prompt 2 – Detailed Prompt:</h4>
 A futuristic city with tall glass buildings, glowing lights, flying vehicles and people walking on the streets at night.
 <h4>Prompt 3 – Refined Prompt:</h4>
