@@ -58,7 +58,9 @@ A futuristic city with tall glass buildings, glowing lights, flying vehicles and
 <h4>Prompt 3 – Refined Prompt:</h4>
 A realistic futuristic city at night with tall glass skyscrapers, neon blue and purple lights, flying cars moving between buildings, people walking on the streets, cinematic lighting and smooth camera movement.
 
+
 # Comparison Report
+
 <p>- Original Video: Used as a reference for identifying objects, colors, lighting and movement.
 - Generated Video: Created using the refined text prompt.
 - Similarities: The generated video contains similar objects, colors and visual style.
